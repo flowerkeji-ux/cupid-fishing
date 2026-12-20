@@ -1,8 +1,15 @@
-# Fishing
+# Cat, Fishing
 
 [![Fishing](https://cupid.hackclub.com/api/games/pjd5p30ya2/thumbnail.png?v=0e3ae41620fb)](https://cupid.hackclub.com/play/pjd5p30ya2)
 
 My game is about catching fish. Gold fishes are worth more.
+
+Press the space bar to fish.
+Press b to turn on and off the visibility of the fishing box.
+Press r to restart the game once finished.
+
+The sprite is supposed to be a cat, I know it doesnt look like one lol.
+My high score was 830. Its probably easily beatable lol.
 
 **[Play it on Cupid](https://cupid.hackclub.com/play/pjd5p30ya2)**
 
